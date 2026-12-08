@@ -73,32 +73,69 @@ exploring: AI/LLM integration
 <!-- ================= FEATURED ================= -->
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/Delowar-Hossen/wp-headless-react-frontend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Delowar-Hossen&repo=wp-headless-react-frontend&theme=tokyonight&hide_border=true&border_radius=10" alt="wp-headless-react-frontend"/>
-  </a>
-  <a href="https://github.com/Delowar-Hossen/laravel-react-crud-with-rest-api">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Delowar-Hossen&repo=laravel-react-crud-with-rest-api&theme=tokyonight&hide_border=true&border_radius=10" alt="laravel-react-crud-with-rest-api"/>
-  </a>
-  <a href="https://github.com/Delowar-Hossen/wp-ichart-react-plugin">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Delowar-Hossen&repo=wp-ichart-react-plugin&theme=tokyonight&hide_border=true&border_radius=10" alt="wp-ichart-react-plugin"/>
-  </a>
-  <a href="https://github.com/Delowar-Hossen/drag-and-drop-sorting-with-jquery-php-mysql">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Delowar-Hossen&repo=drag-and-drop-sorting-with-jquery-php-mysql&theme=tokyonight&hide_border=true&border_radius=10" alt="drag-and-drop-sorting-with-jquery-php-mysql"/>
-  </a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 [WP Headless React Frontend](https://github.com/Delowar-Hossen/wp-headless-react-frontend)
+React front-end consuming WordPress as a headless CMS via the REST API.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![WordPress](https://img.shields.io/badge/WordPress_REST-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Stars](https://img.shields.io/github/stars/Delowar-Hossen/wp-headless-react-frontend?style=flat-square&color=2563eb)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔗 [Laravel + React CRUD with REST API](https://github.com/Delowar-Hossen/laravel-react-crud-with-rest-api)
+Full-stack CRUD app with a Laravel REST API back-end and a React front-end.
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Stars](https://img.shields.io/github/stars/Delowar-Hossen/laravel-react-crud-with-rest-api?style=flat-square&color=2563eb)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 [WP iChart React Plugin](https://github.com/Delowar-Hossen/wp-ichart-react-plugin)
+WordPress plugin with a React-powered interface for building charts.
+
+![WordPress](https://img.shields.io/badge/WordPress_Plugin-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Stars](https://img.shields.io/github/stars/Delowar-Hossen/wp-ichart-react-plugin?style=flat-square&color=2563eb)
+
+</td>
+<td width="50%" valign="top">
+
+### 🗂️ [Drag & Drop Sorting](https://github.com/Delowar-Hossen/drag-and-drop-sorting-with-jquery-php-mysql)
+Drag-and-drop ordering that persists the new order to MySQL.
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Stars](https://img.shields.io/github/stars/Delowar-Hossen/drag-and-drop-sorting-with-jquery-php-mysql?style=flat-square&color=2563eb)
+
+</td>
+</tr>
+</table>
 
 <!-- ================= STATS ================= -->
 ## 📊 GitHub Activity
 
+<!-- These cards are generated inside this repo by .github/workflows/profile-cards.yml (runs daily) -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Delowar-Hossen&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=10&rank_icon=github" alt="GitHub stats"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=Delowar-Hossen&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details"/>
+</p>
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages"/>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Delowar-Hossen&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="Contribution graph"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Delowar-Hossen/Delowar-Hossen/output/github-snake-dark.svg">
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/Delowar-Hossen/Delowar-Hossen/output/github-snake.svg">
+</picture>
 
 <!-- ================= CONTACT ================= -->
 ## 🤝 Let's Work Together
