@@ -5,10 +5,15 @@
 🖊️ Love to write code <br> 
 🎤 like to learn new things </p> 
 
+## 👋 About Me
 
+Senior Software Engineer with **10+ years** of experience building scalable web products.
+At **QuantumCloud**, I [lead / build] [product or plugin names], used by **[N]+ sites/users**.
 
-## 🚀 About Me
-I’m a Full-stack Web Developer passionate about making error-free websites with 100% client satisfaction. I love to solve real-world problems. I am strategic and goal-oriented, and I always work with an end goal in mind. Over the past years, I created 100s of websites for my clients. I pride myself on doing quality work and maintaining excellent communication. Most of the time I work with WordPress but some technologies I enjoy working with include Laravel, ReactJS, JavaScript as well as PHP. 
+- 🏗️ Focus: WordPress plugin architecture, REST APIs, Laravel back-ends, React/Next.js front-ends
+- ⚡ Impact: [e.g. cut page load time by 40%, shipped N plugin releases, mentored N developers]
+- 🤖 Currently exploring: [AI/LLM integration, headless WordPress, ...]
+- 💬 Ask me about: WordPress internals, plugin performance, Laravel APIs
 
 ## 👨‍💻 Skills & Experiance: 
 ✅ WordPress <br> 
