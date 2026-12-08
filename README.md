@@ -25,7 +25,7 @@
 <tr>
 <td width="60%" valign="top">
 
-I'm a **Senior Software Engineer at [QuantumCloud](https://www.quantumcloud.com)** with **10+ years** of experience designing, building and shipping scalable web products — from WordPress plugins used in production to Laravel back-ends and React / Next.js front-ends.
+I'm a **Senior Software Engineer at [QuantumCloud](https://www.quantumcloud.net)** with **10+ years** of experience designing, building and shipping scalable web products — from WordPress plugins used in production to Laravel back-ends and React / Next.js front-ends.
 
 I care about **clean architecture, performance, and maintainable code** that teams can build on.
 
